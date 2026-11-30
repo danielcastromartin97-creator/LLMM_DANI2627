@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 30/11/2026
+  Ejercicio: E13 - Clases e id
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases e id</title>
+    <style>
+      .destacado {
+        background-color: #fff3cd;
+        border-left: 4px solid #f0ad4e;
+        padding: 8px;
+      }
+
+      .grande {
+        font-size: 1.3em;
+        font-weight: bold;
+      }
+
+      #aviso-principal {
+        background-color: #c0392b;
+        color: white;
+        text-align: center;
+        padding: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Clases e id</h1>
+    <p id="aviso-principal">Aviso: el examen de Lenguajes de Marcas es el próximo lunes.</p>
+    <p class="destacado">Primer párrafo con la clase destacado.</p>
+    <p>Párrafo normal, sin clase.</p>
+    <p class="destacado">Segundo párrafo con la clase destacado.</p>
+    <p class="destacado">Tercer párrafo con la clase destacado.</p>
+    <p class="destacado grande">Este párrafo tiene dos clases a la vez: destacado y grande.</p>
+    <!--
+      Prueba del id repetido: puse id="aviso-principal" también en otro párrafo.
+      El validador dio el error: "Duplicate ID aviso-principal."
+      Un id tiene que ser único en la página; si quiero repetir un estilo uso una clase.
+      Lo he corregido quitando el segundo id.
+    -->
+  </body>
+</html>

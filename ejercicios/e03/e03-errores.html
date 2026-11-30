@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 30/11/2026
+  Ejercicio: E03 - Caza el error
+
+  Errores encontrados en el código original y cómo los he corregido:
+  1. <HTML> en mayúsculas y sin lang      -> <html lang="es">
+  2. Faltaba <meta charset="UTF-8">        -> añadido en el head
+  3. <p>Bienvenidos</p> dentro del head    -> movido al body (el head no admite contenido visible)
+  4. <h1>Mi página</h2>                    -> cierre correcto </h1>
+  5. <strong> mal anidado: <p>...<strong>...</p></strong> -> se cierra primero strong y luego p
+  6. <a href web.html> sin = ni comillas   -> href="web.html"
+  7. Faltaba cerrar </html> al final       -> añadido
+  Resultado tras corregir: "No errors or warnings to show."
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Errores</title>
+  </head>
+  <body>
+    <p>Bienvenidos</p>
+    <h1>Mi página</h1>
+    <p>Texto en <strong>negrita</strong></p>
+    <a href="web.html">Enlace</a>
+  </body>
+</html>

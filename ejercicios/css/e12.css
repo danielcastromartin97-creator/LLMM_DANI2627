@@ -1,0 +1,18 @@
+/* Autor: Daniel Castro Martín | Fecha: 30/11/2026 | Ejercicio: E12 */
+
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+h2 {
+  color: #c0392b;
+}
+
+p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fondo {
+  background-color: rgba(255, 215, 0, 0.3);
+}

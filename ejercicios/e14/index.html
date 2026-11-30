@@ -1,2 +1,29 @@
-<h1>Estoy en INDEX</h1>
-<img src="img/logo.png" alt="Logo">
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 30/11/2026
+  Ejercicio: E14 - Rutas en papel
+
+  Rutas relativas pedidas:
+  - De index.html a logo.png      -> img/logo.png
+  - De dam.html a index.html      -> ../index.html
+  - De dam.html a estilos.css     -> ../css/estilos.css
+  - De contacto.html a dam.html   -> ciclos/dam.html
+  - De dam.html a una web externa -> https://www.todofp.es (ruta absoluta)
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+  </head>
+  <body>
+    <h1>Inicio</h1>
+    <p><img src="img/logo.png" alt="Logotipo del ciclo DAM" width="200" height="80"></p>
+    <ul>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="ciclos/dam.html">Ciclo DAM</a></li>
+    </ul>
+  </body>
+</html>

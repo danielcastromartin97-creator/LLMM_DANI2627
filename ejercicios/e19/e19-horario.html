@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 30/11/2026
+  Ejercicio: E19 - Tu horario
+  Cuadrícula: 6 columnas (hora + 5 días) y 7 filas de datos (6 horas de clase + recreo).
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario de 1.º DAM</title>
+    <style>
+      table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse;
+      }
+
+      th, td {
+        padding: 6px 10px;
+        text-align: center;
+      }
+
+      caption {
+        font-weight: bold;
+        margin-bottom: 8px;
+      }
+
+      .recreo {
+        background-color: #eeeeee;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Mi horario semanal</h1>
+    <table>
+      <caption>Horario de 1.º DAM — IES Antonio Gala</caption>
+      <thead>
+        <tr>
+          <th scope="col">Hora</th>
+          <th scope="col">Lunes</th>
+          <th scope="col">Martes</th>
+          <th scope="col">Miércoles</th>
+          <th scope="col">Jueves</th>
+          <th scope="col">Viernes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">8:15</th>
+          <td rowspan="2">Programación</td>
+          <td rowspan="2">Sistemas Informáticos</td>
+          <td rowspan="2">Bases de Datos</td>
+          <td rowspan="2">Programación</td>
+          <td>Lenguajes de Marcas</td>
+        </tr>
+        <tr>
+          <th scope="row">9:15</th>
+          <!-- lunes a jueves ocupados por el rowspan -->
+          <td rowspan="2">Itinerario Personal para la Empleabilidad</td>
+        </tr>
+        <tr>
+          <th scope="row">10:15</th>
+          <td>Bases de Datos</td>
+          <td>Programación</td>
+          <td>Lenguajes de Marcas</td>
+          <td>Entornos de Desarrollo</td>
+          <!-- viernes ocupado por el rowspan -->
+        </tr>
+        <tr>
+          <th scope="row">11:15</th>
+          <td colspan="5" class="recreo">RECREO</td>
+        </tr>
+        <tr>
+          <th scope="row">11:45</th>
+          <td rowspan="2">Lenguajes de Marcas</td>
+          <td rowspan="2">Bases de Datos</td>
+          <td rowspan="2">Programación</td>
+          <td rowspan="2">Sistemas Informáticos</td>
+          <td rowspan="2">Programación</td>
+        </tr>
+        <tr>
+          <th scope="row">12:45</th>
+          <!-- todos los días ocupados por el rowspan -->
+        </tr>
+        <tr>
+          <th scope="row">13:45</th>
+          <td>Entornos de Desarrollo</td>
+          <td>Itinerario Personal para la Empleabilidad</td>
+          <td>Sistemas Informáticos</td>
+          <td>Digitalización Aplicada</td>
+          <td>Entornos de Desarrollo</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="6">Horario provisional · curso 2026-2027</td>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>
