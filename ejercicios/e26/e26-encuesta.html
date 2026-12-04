@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 04/12/2026
+  Ejercicio: E26 - Encuesta con todos los controles
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de hábitos tecnológicos</title>
+  </head>
+  <body>
+    <h1>Encuesta de hábitos tecnológicos</h1>
+
+    <form action="https://httpbin.org/post" method="post">
+      <p>
+        <label for="edad">Edad</label>
+        <input type="number" id="edad" name="edad" min="16" max="99">
+      </p>
+      <p>
+        <label for="fecha">Fecha en que tuviste tu primer móvil</label>
+        <input type="date" id="fecha" name="fecha_movil">
+      </p>
+      <p>
+        <label for="satisfaccion">Satisfacción con tu ordenador (0 a 10)</label>
+        <input type="range" id="satisfaccion" name="satisfaccion" min="0" max="10" value="5">
+      </p>
+      <p>
+        <label for="color">Color favorito</label>
+        <input type="color" id="color" name="color" value="#143c82">
+      </p>
+
+      <p>Dispositivos que usas a diario:</p>
+      <p>
+        <input type="checkbox" id="disp-movil" name="dispositivos" value="movil">
+        <label for="disp-movil">Móvil</label>
+        <input type="checkbox" id="disp-portatil" name="dispositivos" value="portatil">
+        <label for="disp-portatil">Portátil</label>
+        <input type="checkbox" id="disp-consola" name="dispositivos" value="consola">
+        <label for="disp-consola">Consola</label>
+      </p>
+
+      <p>Sistema operativo principal:</p>
+      <p>
+        <input type="radio" id="so-windows" name="so" value="windows">
+        <label for="so-windows">Windows</label>
+        <input type="radio" id="so-linux" name="so" value="linux">
+        <label for="so-linux">Linux</label>
+        <input type="radio" id="so-macos" name="so" value="macos">
+        <label for="so-macos">macOS</label>
+      </p>
+
+      <p>
+        <label for="uso">¿Para qué usas más el ordenador?</label>
+        <select id="uso" name="uso">
+          <optgroup label="Ocio">
+            <option value="videojuegos">Videojuegos</option>
+            <option value="series">Series y vídeos</option>
+          </optgroup>
+          <optgroup label="Estudios y trabajo">
+            <option value="programar">Programar</option>
+            <option value="ofimatica">Ofimática</option>
+          </optgroup>
+        </select>
+      </p>
+
+      <p>
+        <label for="navegador">Navegador que usas</label>
+        <input type="text" id="navegador" name="navegador" list="navegadores">
+        <datalist id="navegadores">
+          <option value="Chrome"></option>
+          <option value="Firefox"></option>
+          <option value="Edge"></option>
+          <option value="Safari"></option>
+        </datalist>
+      </p>
+
+      <p>
+        <button type="submit">Enviar encuesta</button>
+      </p>
+    </form>
+  </body>
+</html>
+<!--
+  Valores que llegan a httpbin (apartado "form"):
+  - edad: el número escrito, p. ej. "19".
+  - fecha_movil: siempre en formato año-mes-día, p. ej. "2018-09-15", aunque se vea 15/09/2018.
+  - satisfaccion: el número de la posición del deslizador, p. ej. "8".
+  - color: el color en hexadecimal, p. ej. "#143c82".
+  - dispositivos: solo los checkbox marcados; si marco dos, llega una lista ["movil", "portatil"].
+    Si no marco ninguno, no llega nada.
+  - so: el value del radio elegido, p. ej. "linux". Solo se puede marcar uno porque comparten name.
+  - uso: el value de la opción, no el texto que se ve, p. ej. "programar".
+  - navegador: el texto escrito o elegido de la lista; también admite algo que no esté en el datalist.
+-->

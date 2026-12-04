@@ -10,11 +10,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Multimedia | IES Antonio Gala</title>
     <link rel="icon" href="img/favicon.png" type="image/png">
+    <!-- E24: que imágenes, vídeos e iframes no se salgan de la pantalla en móvil -->
+    <style>
+      img, video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      iframe {
+        max-width: 100%;
+      }
+    </style>
   </head>
   <body>
     <header>
-      <a href="index.html"><img src="img/logo.png" alt="Inicio" width="200" height="80"></a>
-      <nav>
+      <a href="index.html"><img src="img/logo.png" alt="Logotipo DAM, ir a la página de inicio" width="200" height="80"></a>
+      <nav aria-label="Menú principal">
         <a href="index.html">Inicio</a> |
         <a href="ciclos.html">Ciclos</a> |
         <a href="contacto.html">Contacto</a> |
@@ -23,34 +34,41 @@
       </nav>
     </header>
 
-    <h1>Multimedia</h1>
+    <main>
 
-    <h2>Vídeo</h2>
-    <video controls width="640" height="360" poster="media/poster.jpg">
-      <source src="media/video.webm" type="video/webm">
-      <source src="media/video.mp4" type="video/mp4">
-      Tu navegador no puede reproducir este vídeo.
-    </video>
+      <h1>Multimedia</h1>
 
-    <h2>Audio</h2>
-    <audio controls>
-      <source src="media/audio.mp3" type="audio/mpeg">
-      Tu navegador no puede reproducir este audio.
-    </audio>
+      <h2>Vídeo</h2>
+      <video controls width="640" height="360" poster="media/poster.jpg">
+        <source src="media/video.webm" type="video/webm">
+        <source src="media/video.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este vídeo.
+      </video>
 
-    <h2>Vídeo de YouTube</h2>
-    <!-- Sustituir VIDEO_ID por el código de Compartir › Insertar del vídeo elegido -->
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="Vídeo de YouTube sobre HTML" allowfullscreen></iframe>
+      <h2>Audio</h2>
+      <audio controls>
+        <source src="media/audio.mp3" type="audio/mpeg">
+        Tu navegador no puede reproducir este audio.
+      </audio>
 
-    <h2>Dónde está mi instituto</h2>
-    <iframe src="https://www.google.com/maps?q=IES+Antonio+Gala,+Palma+del+R%C3%ADo&amp;output=embed" width="600" height="450" title="Mapa del IES Antonio Gala en Palma del Río" loading="lazy"></iframe>
+      <h2>Vídeo de YouTube</h2>
+      <!-- Sustituir VIDEO_ID por el código de Compartir › Insertar del vídeo elegido -->
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="Vídeo de YouTube sobre HTML" allowfullscreen></iframe>
 
-    <!--
-      Prueba de autoplay:
-      - <video autoplay controls ...> sin muted: Chrome y Firefox NO lo reproducen solo,
-        porque bloquean la reproducción automática de vídeos con sonido.
-      - <video autoplay muted controls ...>: el vídeo SÍ empieza solo, porque está silenciado.
-      Por eso, si se quiere autoplay, hay que añadir siempre muted.
-    -->
+      <h2>Dónde está mi instituto</h2>
+      <iframe src="https://www.google.com/maps?q=IES+Antonio+Gala,+Palma+del+R%C3%ADo&amp;output=embed" width="600" height="450" title="Mapa del IES Antonio Gala en Palma del Río" loading="lazy"></iframe>
+
+      <!--
+        Prueba de autoplay:
+        - <video autoplay controls ...> sin muted: Chrome y Firefox NO lo reproducen solo,
+          porque bloquean la reproducción automática de vídeos con sonido.
+        - <video autoplay muted controls ...>: el vídeo SÍ empieza solo, porque está silenciado.
+        Por eso, si se quiere autoplay, hay que añadir siempre muted.
+      -->
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Daniel Castro Martín · 1.º DAM · IES Antonio Gala</p>
+    </footer>
   </body>
 </html>

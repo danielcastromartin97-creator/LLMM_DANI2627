@@ -10,11 +10,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ciclos | IES Antonio Gala</title>
     <link rel="icon" href="img/favicon.png" type="image/png">
+    <!-- E24: que imágenes, vídeos e iframes no se salgan de la pantalla en móvil -->
+    <style>
+      img, video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      iframe {
+        max-width: 100%;
+      }
+    </style>
   </head>
   <body>
     <header id="arriba">
-      <a href="index.html"><img src="img/logo.png" alt="Inicio" width="200" height="80"></a>
-      <nav>
+      <a href="index.html"><img src="img/logo.png" alt="Logotipo DAM, ir a la página de inicio" width="200" height="80"></a>
+      <nav aria-label="Menú principal">
         <a href="index.html">Inicio</a> |
         <a href="ciclos.html">Ciclos</a> |
         <a href="contacto.html">Contacto</a> |
@@ -23,33 +34,40 @@
       </nav>
     </header>
 
-    <h1>Ciclos de informática</h1>
+    <main>
 
-    <h2>Índice</h2>
-    <p>
-      <a href="#smr">SMR</a> ·
-      <a href="#dam">DAM</a> ·
-      <a href="#daw">DAW</a>
-    </p>
+      <h1>Ciclos de informática</h1>
 
-    <section id="smr">
-      <h2>Sistemas Microinformáticos y Redes (SMR)</h2>
-      <p>Ciclo de grado medio de dos cursos. Se aprende a montar y reparar equipos, instalar sistemas operativos y configurar redes locales.</p>
-      <p>Al terminar se puede trabajar como técnico de soporte o seguir estudiando un grado superior.</p>
-    </section>
+      <h2>Índice</h2>
+      <p>
+        <a href="#smr">SMR</a> ·
+        <a href="#dam">DAM</a> ·
+        <a href="#daw">DAW</a>
+      </p>
 
-    <section id="dam">
-      <h2>Desarrollo de Aplicaciones Multiplataforma (DAM)</h2>
-      <p>Ciclo de grado superior de dos cursos. Se aprende a programar aplicaciones de escritorio y móviles, a trabajar con bases de datos y a usar entornos de desarrollo.</p>
-      <p>En primero se estudian Programación, Bases de Datos, Sistemas Informáticos, Entornos de Desarrollo y Lenguajes de Marcas, entre otros módulos.</p>
-    </section>
+      <section id="smr">
+        <h2>Sistemas Microinformáticos y Redes (SMR)</h2>
+        <p>Ciclo de grado medio de dos cursos. Se aprende a montar y reparar equipos, instalar sistemas operativos y configurar redes locales.</p>
+        <p>Al terminar se puede trabajar como técnico de soporte o seguir estudiando un grado superior.</p>
+      </section>
 
-    <section id="daw">
-      <h2>Desarrollo de Aplicaciones Web (DAW)</h2>
-      <p>Ciclo de grado superior que comparte el primer curso con DAM. En segundo se centra en el desarrollo web en el cliente y en el servidor.</p>
-      <p>Está orientado a crear páginas y aplicaciones web completas.</p>
-    </section>
+      <section id="dam">
+        <h2>Desarrollo de Aplicaciones Multiplataforma (DAM)</h2>
+        <p>Ciclo de grado superior de dos cursos. Se aprende a programar aplicaciones de escritorio y móviles, a trabajar con bases de datos y a usar entornos de desarrollo.</p>
+        <p>En primero se estudian Programación, Bases de Datos, Sistemas Informáticos, Entornos de Desarrollo y Lenguajes de Marcas, entre otros módulos.</p>
+      </section>
 
-    <p><a href="#arriba">Volver arriba</a></p>
+      <section id="daw">
+        <h2>Desarrollo de Aplicaciones Web (DAW)</h2>
+        <p>Ciclo de grado superior que comparte el primer curso con DAM. En segundo se centra en el desarrollo web en el cliente y en el servidor.</p>
+        <p>Está orientado a crear páginas y aplicaciones web completas.</p>
+      </section>
+
+      <p><a href="#arriba">Volver arriba</a></p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Daniel Castro Martín · 1.º DAM · IES Antonio Gala</p>
+    </footer>
   </body>
 </html>

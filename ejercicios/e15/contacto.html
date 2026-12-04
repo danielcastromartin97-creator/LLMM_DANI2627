@@ -10,11 +10,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto | IES Antonio Gala</title>
     <link rel="icon" href="img/favicon.png" type="image/png">
+    <!-- E24: que imágenes, vídeos e iframes no se salgan de la pantalla en móvil -->
+    <style>
+      img, video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      iframe {
+        max-width: 100%;
+      }
+    </style>
   </head>
   <body>
     <header>
-      <a href="index.html"><img src="img/logo.png" alt="Inicio" width="200" height="80"></a>
-      <nav>
+      <a href="index.html"><img src="img/logo.png" alt="Logotipo DAM, ir a la página de inicio" width="200" height="80"></a>
+      <nav aria-label="Menú principal">
         <a href="index.html">Inicio</a> |
         <a href="ciclos.html">Ciclos</a> |
         <a href="contacto.html">Contacto</a> |
@@ -23,9 +34,16 @@
       </nav>
     </header>
 
-    <h1>Contacto</h1>
-    <p><a href="mailto:danielcastromartin22@gmail.com?subject=Consulta%20sobre%20los%20ciclos">Escríbeme un correo</a></p>
-    <p><a href="tel:+34600000000">Llamar al +34 600 000 000</a></p>
-    <p>Página del ministerio: <a href="https://www.todofp.es" target="_blank" rel="noopener">TodoFP</a></p>
+    <main>
+
+      <h1>Contacto</h1>
+      <p><a href="mailto:danielcastromartin22@gmail.com?subject=Consulta%20sobre%20los%20ciclos">Escríbeme un correo</a></p>
+      <p><a href="tel:+34600000000">Llamar al +34 600 000 000</a></p>
+      <p>Página del ministerio: <a href="https://www.todofp.es" target="_blank" rel="noopener">TodoFP</a></p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Daniel Castro Martín · 1.º DAM · IES Antonio Gala</p>
+    </footer>
   </body>
 </html>

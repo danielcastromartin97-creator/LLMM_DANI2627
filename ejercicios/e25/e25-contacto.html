@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 04/12/2026
+  Ejercicio: E25 - Formulario de contacto
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de contacto</title>
+  </head>
+  <body>
+    <h1>Contacto</h1>
+
+    <!-- Versión final: POST. La prueba con GET está explicada abajo -->
+    <form action="https://httpbin.org/post" method="post">
+      <p>
+        <label for="nombre">Nombre</label><br>
+        <input type="text" id="nombre" name="nombre">
+      </p>
+      <p>
+        <label for="correo">Correo electrónico</label><br>
+        <input type="email" id="correo" name="correo">
+      </p>
+      <p>
+        <label for="asunto">Asunto</label><br>
+        <input type="text" id="asunto" name="asunto">
+      </p>
+      <p>
+        <label for="mensaje">Mensaje</label><br>
+        <textarea id="mensaje" name="mensaje" rows="5" cols="40"></textarea>
+      </p>
+      <p>
+        <button type="submit">Enviar</button>
+      </p>
+    </form>
+  </body>
+</html>
+<!--
+  Paso 2 · Con method="get" y action="https://httpbin.org/get":
+    Al enviar, los datos van en la URL, después del ?, como pares name=valor separados por &:
+    https://httpbin.org/get?nombre=Dani&correo=dani%40ejemplo.com&asunto=Prueba&mensaje=Hola
+    httpbin los devuelve en el apartado "args". La @ aparece como %40 y los espacios como +.
+
+  Paso 3 · Con method="post" y action="https://httpbin.org/post":
+    La URL ya no lleva los datos. Se ven en DevTools > Red (Network) > petición "post"
+    > Carga útil (Payload) > Datos del formulario, y httpbin los devuelve en "form".
+
+  Paso 4 · Quitando el atributo name del campo "asunto":
+    El campo se ve y se puede rellenar, pero no aparece ni en la URL ni en la carga útil.
+    Sin name, el navegador no envía ese campo. Después he vuelto a poner el name.
+-->

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 04/12/2026
+  Ejercicio: E28 - Formulario de matrícula
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula | IES Antonio Gala</title>
+  </head>
+  <body>
+    <header>
+      <h1>Formulario de matrícula</h1>
+      <p>Ciclos formativos de informática · Curso 2026-2027</p>
+    </header>
+
+    <main>
+      <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Datos personales</legend>
+          <p>
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required minlength="2" autocomplete="given-name">
+          </p>
+          <p>
+            <label for="apellidos">Apellidos</label>
+            <input type="text" id="apellidos" name="apellidos" required minlength="2" autocomplete="family-name">
+          </p>
+          <p>
+            <label for="dni">DNI</label>
+            <input type="text" id="dni" name="dni" required pattern="[0-9]{8}[A-Za-z]"
+                   title="8 números y una letra. Ejemplo: 12345678Z">
+          </p>
+          <p>
+            <label for="nacimiento">Fecha de nacimiento</label>
+            <input type="date" id="nacimiento" name="nacimiento" required>
+          </p>
+          <p>
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required autocomplete="email">
+          </p>
+          <p>
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}"
+                   title="9 números sin espacios. Ejemplo: 600123456" autocomplete="tel">
+          </p>
+          <p>
+            <label for="foto">Foto tipo carné</label>
+            <input type="file" id="foto" name="foto" accept="image/*">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos académicos</legend>
+          <p>
+            <label for="ciclo">Ciclo</label>
+            <select id="ciclo" name="ciclo" required>
+              <option value="">Elige un ciclo</option>
+              <optgroup label="Grado medio">
+                <option value="smr">Sistemas Microinformáticos y Redes (SMR)</option>
+              </optgroup>
+              <optgroup label="Grado superior">
+                <option value="dam">Desarrollo de Aplicaciones Multiplataforma (DAM)</option>
+                <option value="daw">Desarrollo de Aplicaciones Web (DAW)</option>
+              </optgroup>
+            </select>
+          </p>
+          <p>Curso:</p>
+          <p>
+            <input type="radio" id="curso-1" name="curso" value="1" required>
+            <label for="curso-1">Primero</label>
+            <input type="radio" id="curso-2" name="curso" value="2">
+            <label for="curso-2">Segundo</label>
+          </p>
+          <p>
+            <label for="estudios">Estudios con los que accedes</label>
+            <input type="text" id="estudios" name="estudios" list="lista-estudios">
+            <datalist id="lista-estudios">
+              <option value="Bachillerato"></option>
+              <option value="Ciclo de grado medio"></option>
+              <option value="Prueba de acceso"></option>
+            </datalist>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Módulos en los que te matriculas</legend>
+          <p>
+            <input type="checkbox" id="mod-prog" name="modulos" value="programacion">
+            <label for="mod-prog">Programación</label>
+          </p>
+          <p>
+            <input type="checkbox" id="mod-bd" name="modulos" value="bases-datos">
+            <label for="mod-bd">Bases de Datos</label>
+          </p>
+          <p>
+            <input type="checkbox" id="mod-si" name="modulos" value="sistemas">
+            <label for="mod-si">Sistemas Informáticos</label>
+          </p>
+          <p>
+            <input type="checkbox" id="mod-ed" name="modulos" value="entornos">
+            <label for="mod-ed">Entornos de Desarrollo</label>
+          </p>
+          <p>
+            <input type="checkbox" id="mod-llmm" name="modulos" value="lenguajes-marcas">
+            <label for="mod-llmm">Lenguajes de Marcas</label>
+          </p>
+          <p>
+            <input type="checkbox" id="mod-ipe" name="modulos" value="ipe">
+            <label for="mod-ipe">Itinerario Personal para la Empleabilidad I</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="condiciones" name="condiciones" value="acepto" required>
+          <label for="condiciones">He leído y acepto las condiciones de matrícula</label>
+        </p>
+
+        <p>
+          <button type="submit">Enviar matrícula</button>
+          <button type="reset">Borrar</button>
+        </p>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Daniel Castro Martín · Formulario de práctica, no es una matrícula real</p>
+    </footer>
+  </body>
+</html>

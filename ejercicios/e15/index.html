@@ -10,11 +10,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio | IES Antonio Gala</title>
     <link rel="icon" href="img/favicon.png" type="image/png">
+    <!-- E24: que imágenes, vídeos e iframes no se salgan de la pantalla en móvil -->
+    <style>
+      img, video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      iframe {
+        max-width: 100%;
+      }
+    </style>
   </head>
   <body>
     <header>
-      <a href="index.html"><img src="img/logo.png" alt="Inicio" width="200" height="80"></a>
-      <nav>
+      <a href="index.html"><img src="img/logo.png" alt="Logotipo DAM, ir a la página de inicio" width="200" height="80"></a>
+      <nav aria-label="Menú principal">
         <a href="index.html">Inicio</a> |
         <a href="ciclos.html">Ciclos</a> |
         <a href="contacto.html">Contacto</a> |
@@ -23,8 +34,15 @@
       </nav>
     </header>
 
-    <h1>Bienvenido al mini-sitio de informática</h1>
-    <p>Aquí tienes información sobre los ciclos de informática, una galería de componentes y una página multimedia.</p>
-    <p>Más información oficial en <a href="https://www.todofp.es" target="_blank" rel="noopener">TodoFP</a> (se abre en una pestaña nueva).</p>
+    <main>
+
+      <h1>Bienvenido al mini-sitio de informática</h1>
+      <p>Aquí tienes información sobre los ciclos de informática, una galería de componentes y una página multimedia.</p>
+      <p>Más información oficial en <a href="https://www.todofp.es" target="_blank" rel="noopener">TodoFP</a> (se abre en una pestaña nueva).</p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Daniel Castro Martín · 1.º DAM · IES Antonio Gala</p>
+    </footer>
   </body>
 </html>

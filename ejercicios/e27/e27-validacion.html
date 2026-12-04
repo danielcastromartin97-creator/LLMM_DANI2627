@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 04/12/2026
+  Ejercicio: E27 - Validación (encuesta de E26 con validación y fieldset)
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta con validación</title>
+  </head>
+  <body>
+    <h1>Encuesta de hábitos tecnológicos</h1>
+
+    <form action="https://httpbin.org/post" method="post">
+      <fieldset>
+        <legend>Datos personales</legend>
+        <p>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required minlength="3">
+        </p>
+        <p>
+          <label for="dni">DNI</label>
+          <input type="text" id="dni" name="dni" required pattern="[0-9]{8}[A-Za-z]"
+                 title="8 números y una letra, sin espacios ni guiones. Ejemplo: 12345678Z">
+        </p>
+        <p>
+          <label for="cp">Código postal</label>
+          <input type="text" id="cp" name="cp" required pattern="[0-9]{5}"
+                 title="5 números. Ejemplo: 41400">
+        </p>
+        <p>
+          <label for="edad">Edad</label>
+          <input type="number" id="edad" name="edad" required min="16" max="99">
+        </p>
+        <p>
+          <label for="hoy">Fecha de la encuesta</label>
+          <input type="date" id="hoy" name="fecha_encuesta" value="2026-12-04" readonly>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Hábitos tecnológicos</legend>
+        <p>
+          <label for="fecha">Fecha en que tuviste tu primer móvil</label>
+          <input type="date" id="fecha" name="fecha_movil">
+        </p>
+        <p>
+          <label for="satisfaccion">Satisfacción con tu ordenador (0 a 10)</label>
+          <input type="range" id="satisfaccion" name="satisfaccion" min="0" max="10" value="5">
+        </p>
+        <p>
+          <label for="color">Color favorito</label>
+          <input type="color" id="color" name="color" value="#143c82">
+        </p>
+
+        <p>Dispositivos que usas a diario:</p>
+        <p>
+          <input type="checkbox" id="disp-movil" name="dispositivos" value="movil">
+          <label for="disp-movil">Móvil</label>
+          <input type="checkbox" id="disp-portatil" name="dispositivos" value="portatil">
+          <label for="disp-portatil">Portátil</label>
+          <input type="checkbox" id="disp-consola" name="dispositivos" value="consola">
+          <label for="disp-consola">Consola</label>
+        </p>
+
+        <p>Sistema operativo principal:</p>
+        <p>
+          <input type="radio" id="so-windows" name="so" value="windows" required>
+          <label for="so-windows">Windows</label>
+          <input type="radio" id="so-linux" name="so" value="linux">
+          <label for="so-linux">Linux</label>
+          <input type="radio" id="so-macos" name="so" value="macos">
+          <label for="so-macos">macOS</label>
+        </p>
+
+        <p>
+          <label for="uso">¿Para qué usas más el ordenador?</label>
+          <select id="uso" name="uso" required>
+            <option value="">Elige una opción</option>
+            <optgroup label="Ocio">
+              <option value="videojuegos">Videojuegos</option>
+              <option value="series">Series y vídeos</option>
+            </optgroup>
+            <optgroup label="Estudios y trabajo">
+              <option value="programar">Programar</option>
+              <option value="ofimatica">Ofimática</option>
+            </optgroup>
+          </select>
+        </p>
+
+        <p>
+          <label for="navegador">Navegador que usas</label>
+          <input type="text" id="navegador" name="navegador" list="navegadores">
+          <datalist id="navegadores">
+            <option value="Chrome"></option>
+            <option value="Firefox"></option>
+            <option value="Edge"></option>
+            <option value="Safari"></option>
+          </datalist>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Enviar encuesta</button>
+      </p>
+    </form>
+  </body>
+</html>
+<!--
+  Mensajes del navegador (Chrome) al enviar con datos incorrectos:
+  - Campo obligatorio vacío: "Completa este campo."
+  - Nombre "Da": "Aumenta la longitud del texto a 3 caracteres como mínimo
+    (actualmente, el texto tiene 2 caracteres)."
+  - DNI "1234": "Utiliza un formato que coincida con el solicitado: 8 números y una letra..."
+    (el texto del title aparece en el mensaje).
+  - Edad 12: "El valor debe ser superior o igual a 16."
+  - Ningún radio marcado: "Selecciona una de estas opciones."
+  - Select sin elegir: "Selecciona un elemento de la lista."
+  - La fecha de la encuesta no se puede cambiar (readonly), pero sí se envía.
+
+  ¿Por qué el servidor debe volver a validar?
+  He borrado el required del DNI con DevTools (F12 > Elements > doble clic en el atributo)
+  y el formulario se ha enviado con el DNI vacío. La validación del navegador está en
+  el ordenador del usuario y cualquiera puede quitarla o enviar los datos sin usar el
+  formulario. Sirve para ayudar al usuario, pero no da seguridad: el servidor tiene que
+  comprobar otra vez todos los datos antes de guardarlos.
+-->

@@ -12,11 +12,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galería | IES Antonio Gala</title>
     <link rel="icon" href="img/favicon.png" type="image/png">
+    <!-- E24: que imágenes, vídeos e iframes no se salgan de la pantalla en móvil -->
+    <style>
+      img, video {
+        max-width: 100%;
+        height: auto;
+      }
+
+      iframe {
+        max-width: 100%;
+      }
+    </style>
   </head>
   <body>
     <header>
-      <a href="index.html"><img src="img/logo.png" alt="Inicio" width="200" height="80"></a>
-      <nav>
+      <a href="index.html"><img src="img/logo.png" alt="Logotipo DAM, ir a la página de inicio" width="200" height="80"></a>
+      <nav aria-label="Menú principal">
         <a href="index.html">Inicio</a> |
         <a href="ciclos.html">Ciclos</a> |
         <a href="contacto.html">Contacto</a> |
@@ -25,21 +36,28 @@
       </nav>
     </header>
 
-    <h1>Galería de componentes</h1>
+    <main>
 
-    <figure>
-      <img src="img/teclado.jpg" alt="Teclado mecánico negro visto desde arriba" width="600" height="400">
-      <figcaption>Teclado mecánico.</figcaption>
-    </figure>
+      <h1>Galería de componentes</h1>
 
-    <figure>
-      <img src="img/placa-base.jpg" alt="Placa base de ordenador con el zócalo del procesador y las ranuras de memoria" width="600" height="400">
-      <figcaption>Placa base de un PC de sobremesa.</figcaption>
-    </figure>
+      <figure>
+        <img src="img/teclado.jpg" alt="Teclado mecánico negro visto desde arriba" width="600" height="400">
+        <figcaption>Teclado mecánico.</figcaption>
+      </figure>
 
-    <figure>
-      <img src="img/monitor.jpg" alt="Monitor panorámico encendido sobre un escritorio" width="600" height="400">
-      <figcaption>Monitor panorámico.</figcaption>
-    </figure>
+      <figure>
+        <img src="img/placa-base.jpg" alt="Placa base de ordenador con el zócalo del procesador y las ranuras de memoria" width="600" height="400">
+        <figcaption>Placa base de un PC de sobremesa.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="img/monitor.jpg" alt="Monitor panorámico encendido sobre un escritorio" width="600" height="400">
+        <figcaption>Monitor panorámico.</figcaption>
+      </figure>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Daniel Castro Martín · 1.º DAM · IES Antonio Gala</p>
+    </footer>
   </body>
 </html>

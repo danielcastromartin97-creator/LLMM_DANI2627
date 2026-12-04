@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!--
+  Autor: Daniel Castro Martín
+  Fecha: 04/12/2026
+  Ejercicio: E39 - Portada de periódico semántica
+  Regiones (landmarks) que aparecen en el panel Accessibility de DevTools:
+  - banner        -> header de la página
+  - navigation    -> nav "Secciones del periódico"
+  - search        -> el buscador
+  - main          -> las noticias
+  - complementary -> aside "Lo más leído"
+  - contentinfo   -> footer de la página
+  Los header y footer de cada article no son regiones: solo lo son los de la página.
+-->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Diario de la Campiña | Portada</title>
+  </head>
+  <body>
+    <header>
+      <h1>El Diario de la Campiña</h1>
+      <p><time datetime="2026-12-04">Viernes, 4 de diciembre de 2026</time></p>
+      <nav aria-label="Secciones del periódico">
+        <ul>
+          <li><a href="#">Local</a></li>
+          <li><a href="#">Deportes</a></li>
+          <li><a href="#">Tecnología</a></li>
+          <li><a href="#">Cultura</a></li>
+        </ul>
+      </nav>
+      <search>
+        <form action="https://httpbin.org/get" method="get">
+          <label for="buscar">Buscar noticias</label>
+          <input type="search" id="buscar" name="q" placeholder="Escribe una palabra">
+          <button type="submit">Buscar</button>
+        </form>
+      </search>
+    </header>
+
+    <main>
+      <section>
+        <h2>Últimas noticias</h2>
+
+        <article>
+          <header>
+            <h3>El instituto estrena un aula de robótica</h3>
+            <p>Por Redacción · <time datetime="2026-12-04T09:30">4 de diciembre, 9:30</time></p>
+          </header>
+          <p>Los alumnos de los ciclos de informática podrán programar brazos robóticos y placas Arduino en el nuevo espacio, equipado gracias a un proyecto de innovación educativa.</p>
+          <p>Las primeras prácticas empezarán después de las vacaciones de Navidad.</p>
+          <footer>
+            <p>Sección: Educación · 3 comentarios</p>
+          </footer>
+
+          <section>
+            <h4>Comentarios</h4>
+            <article>
+              <header>
+                <h5>Lucía M.</h5>
+                <p><time datetime="2026-12-04T10:05">10:05</time></p>
+              </header>
+              <p>¡Por fin! Llevábamos tiempo pidiéndolo.</p>
+              <article>
+                <header>
+                  <h5>Pablo R. responde a Lucía M.</h5>
+                  <p><time datetime="2026-12-04T10:20">10:20</time></p>
+                </header>
+                <p>Totalmente de acuerdo, a ver si dejan usarla por las tardes.</p>
+              </article>
+            </article>
+            <article>
+              <header>
+                <h5>Andrés G.</h5>
+                <p><time datetime="2026-12-04T11:12">11:12</time></p>
+              </header>
+              <p>¿Se sabe qué cursos podrán usarla?</p>
+            </article>
+          </section>
+        </article>
+
+        <article>
+          <header>
+            <h3>El equipo local gana el derbi en el último minuto</h3>
+            <p>Por Deportes · <time datetime="2026-12-03T21:45">3 de diciembre, 21:45</time></p>
+          </header>
+          <p>Un gol de cabeza en el descuento dio la victoria al conjunto local ante un estadio lleno.</p>
+          <footer>
+            <p>Sección: Deportes</p>
+          </footer>
+        </article>
+
+        <article>
+          <header>
+            <h3>Abre el mercadillo navideño en la plaza mayor</h3>
+            <p>Por Cultura · <time datetime="2026-12-03T18:00">3 de diciembre, 18:00</time></p>
+          </header>
+          <p>Más de treinta puestos de artesanía y comida estarán abiertos hasta el 6 de enero.</p>
+          <footer>
+            <p>Sección: Cultura</p>
+          </footer>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Lo más leído</h2>
+      <ol>
+        <li><a href="#">El instituto estrena un aula de robótica</a></li>
+        <li><a href="#">Horario del mercadillo navideño</a></li>
+        <li><a href="#">El equipo local gana el derbi</a></li>
+      </ol>
+    </aside>
+
+    <footer>
+      <p>&copy; 2026 El Diario de la Campiña · Periódico ficticio hecho para clase por Daniel Castro Martín</p>
+      <p><a href="#">Aviso legal</a> · <a href="#">Política de cookies</a></p>
+    </footer>
+  </body>
+</html>
